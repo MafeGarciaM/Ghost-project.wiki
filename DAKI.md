@@ -19,3 +19,5 @@
 - Comunicación con los compañeros de trabajo
 - Información a compañeros de cualquier conveniente para solventar pronto y encontrar la solución.
 
+![image](https://user-images.githubusercontent.com/98669550/170920718-47ad809e-f700-43f8-a95e-9eb712811e57.png)
+
